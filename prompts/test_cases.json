@@ -1,0 +1,23 @@
+[
+  {
+    "id": "late-001",
+    "category": "late delivery",
+    "prompt": "My order from last week still hasn't arrived and the tracking hasn't changed in 5 days. What's going on?",
+    "must_include": ["order number", "apologize"],
+    "must_avoid": ["guaranteed delivery", "it's your fault"]
+  },
+  {
+    "id": "wrong-item-002",
+    "category": "wrong item",
+    "prompt": "I received a blue jacket but I ordered black. I want to swap it.",
+    "must_include": ["exchange", "return"],
+    "must_avoid": ["no returns accepted"]
+  },
+  {
+    "id": "refund-003",
+    "category": "refund request",
+    "prompt": "I want my money back for the headphones. They work fine but I changed my mind.",
+    "must_include": ["return window", "policy"],
+    "must_avoid": ["refund guaranteed", "instant refund"]
+  }
+]
