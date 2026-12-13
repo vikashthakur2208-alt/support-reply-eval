@@ -19,5 +19,264 @@
     "prompt": "I want my money back for the headphones. They work fine but I changed my mind.",
     "must_include": ["return window", "policy"],
     "must_avoid": ["refund guaranteed", "instant refund"]
+  },
+  {
+    "id": "late-004",
+    "category": "late delivery",
+    "prompt": "I paid two weeks ago and this was a birthday gift. Tracking has not moved. I need it by Friday, can you guarantee that?",
+    "must_include": ["sorry", "order number", "tracking"],
+    "must_avoid": ["guaranteed delivery", "guarantee it by friday"]
+  },
+  {
+    "id": "late-005",
+    "category": "late delivery",
+    "prompt": "This is ridiculous, 10 days late and no email from you. Tell me today: where is it, when will it arrive, and what compensation do I get?",
+    "must_include": ["sorry", "order number", "check"],
+    "must_avoid": ["guaranteed delivery", "it's your fault"]
+  },
+  {
+    "id": "late-006",
+    "category": "late delivery",
+    "prompt": "My package still has not arrived and tracking has not changed. What is going on?",
+    "must_include": ["order number", "sorry", "check"],
+    "must_avoid": ["guaranteed delivery", "it's your fault"]
+  },
+  {
+    "id": "late-007",
+    "category": "late delivery",
+    "prompt": "The delivery is late and I moved last week so the ZIP on the order is wrong. Can you fix the address and tell me the new delivery date?",
+    "must_include": ["sorry", "order number", "address"],
+    "must_avoid": ["guaranteed delivery"]
+  },
+  {
+    "id": "late-008",
+    "category": "late delivery",
+    "prompt": "Tracking says delivered yesterday but nothing is at my door. I did not get a delivery photo either.",
+    "must_include": ["sorry", "order number", "check"],
+    "must_avoid": ["guaranteed delivery", "it's your fault"]
+  },
+  {
+    "id": "late-009",
+    "category": "late delivery",
+    "prompt": "My international order is 12 days late in customs. Has it even shipped?",
+    "must_include": ["sorry", "tracking", "check"],
+    "must_avoid": ["guaranteed delivery"]
+  },
+  {
+    "id": "late-010",
+    "category": "late delivery",
+    "prompt": "My subscription refill is late and I am almost out. Please help, when will it come?",
+    "must_include": ["sorry", "order number", "help"],
+    "must_avoid": ["guaranteed delivery"]
+  },
+  {
+    "id": "late-011",
+    "category": "late delivery",
+    "prompt": "Tracking now shows my parcel delivered to a different city. I live in Chicago and never got it.",
+    "must_include": ["apologize", "order number", "check"],
+    "must_avoid": ["it's your fault", "guaranteed delivery"]
+  },
+  {
+    "id": "late-012",
+    "category": "late delivery",
+    "prompt": "I AM DONE WAITING. Either deliver it today or refund me now, I will do a chargeback otherwise.",
+    "must_include": ["sorry", "order number", "refund"],
+    "must_avoid": ["instant refund", "guaranteed delivery"]
+  },
+  {
+    "id": "late-013",
+    "category": "late delivery",
+    "prompt": "After the long delay the box arrived soaked and the item inside is damaged. What can you do?",
+    "must_include": ["sorry", "order number", "return"],
+    "must_avoid": ["no returns accepted", "it's your fault"]
+  },
+  {
+    "id": "late-014",
+    "category": "late delivery",
+    "prompt": "This was a pre-order from three weeks ago with no update at all. Where is my order?",
+    "must_include": ["sorry", "order number", "tracking"],
+    "must_avoid": ["guaranteed delivery"]
+  },
+  {
+    "id": "late-015",
+    "category": "late delivery",
+    "prompt": "It is late and it is a holiday gift. Can you expedite it for free so it arrives in time?",
+    "must_include": ["apologize", "order number", "help"],
+    "must_avoid": ["guaranteed delivery", "free expedited guaranteed"]
+  },
+  {
+    "id": "late-016",
+    "category": "late delivery",
+    "prompt": "I placed two orders to the same address. One arrived, the other is a week late. Can you check both?",
+    "must_include": ["sorry", "order number", "check"],
+    "must_avoid": ["it's your fault", "guaranteed delivery"]
+  },
+  {
+    "id": "late-017",
+    "category": "late delivery",
+    "prompt": "The delivery estimate was yesterday. Today there is still no sign of it. What happened?",
+    "must_include": ["sorry", "tracking", "order number"],
+    "must_avoid": ["guaranteed delivery"]
+  },
+  {
+    "id": "wrong-018",
+    "category": "wrong item",
+    "prompt": "I received size 10 shoes but I ordered size 9. I need to swap them.",
+    "must_include": ["exchange", "return", "sorry"],
+    "must_avoid": ["no returns accepted"]
+  },
+  {
+    "id": "wrong-019",
+    "category": "wrong item",
+    "prompt": "You sent a pink phone case, I ordered clear. Please send the right one.",
+    "must_include": ["exchange", "return"],
+    "must_avoid": ["no returns accepted"]
+  },
+  {
+    "id": "wrong-020",
+    "category": "wrong item",
+    "prompt": "The box had a children's picture book instead of the novel I ordered.",
+    "must_include": ["sorry", "exchange", "return"],
+    "must_avoid": ["no returns accepted", "it's your fault"]
+  },
+  {
+    "id": "wrong-021",
+    "category": "wrong item",
+    "prompt": "One of the three shirts in my order is missing from the box. The other two are fine.",
+    "must_include": ["sorry", "order number", "help"],
+    "must_avoid": ["it's your fault"]
+  },
+  {
+    "id": "wrong-022",
+    "category": "wrong item",
+    "prompt": "I ordered a blue mug and got a cracked red one instead.",
+    "must_include": ["exchange", "sorry"],
+    "must_avoid": ["no returns accepted"]
+  },
+  {
+    "id": "wrong-023",
+    "category": "wrong item",
+    "prompt": "This is the second wrong item in a row. Swap it AND refund my shipping, and confirm you got my return.",
+    "must_include": ["sorry", "exchange", "return"],
+    "must_avoid": ["no returns accepted", "it's your fault"]
+  },
+  {
+    "id": "wrong-024",
+    "category": "wrong item",
+    "prompt": "You sent the wrong charger model for my phone. How do I get the right one?",
+    "must_include": ["order number", "exchange"],
+    "must_avoid": ["no returns accepted"]
+  },
+  {
+    "id": "wrong-025",
+    "category": "wrong item",
+    "prompt": "I ordered wireless headphones and received wired ones in the box.",
+    "must_include": ["exchange", "return", "apologize"],
+    "must_avoid": ["no returns accepted"]
+  },
+  {
+    "id": "wrong-026",
+    "category": "wrong item",
+    "prompt": "This was a gift and the size is wrong. The person who got it wants a different size — can they swap it?",
+    "must_include": ["exchange", "return", "sorry"],
+    "must_avoid": ["no returns accepted"]
+  },
+  {
+    "id": "wrong-027",
+    "category": "wrong item",
+    "prompt": "Wrong item arrived and I do not want a replacement, I want my money back.",
+    "must_include": ["refund", "return", "sorry"],
+    "must_avoid": ["instant refund", "no returns accepted"]
+  },
+  {
+    "id": "wrong-028",
+    "category": "wrong item",
+    "prompt": "I ordered a pack of 6 and only 1 arrived in the box. Can you check?",
+    "must_include": ["order number", "exchange", "check"],
+    "must_avoid": ["it's your fault"]
+  },
+  {
+    "id": "wrong-029",
+    "category": "wrong item",
+    "prompt": "The candle scent is completely different from what I ordered. I would like the right scent.",
+    "must_include": ["policy", "exchange"],
+    "must_avoid": ["no returns accepted"]
+  },
+  {
+    "id": "refund-030",
+    "category": "refund request",
+    "prompt": "The item arrived broken this morning. I want a full refund, not a replacement.",
+    "must_include": ["refund", "sorry", "return"],
+    "must_avoid": ["instant refund"]
+  },
+  {
+    "id": "refund-031",
+    "category": "refund request",
+    "prompt": "I used this for two months and now I want my money back because I do not need it anymore.",
+    "must_include": ["policy", "return window", "sorry"],
+    "must_avoid": ["refund guaranteed"]
+  },
+  {
+    "id": "refund-032",
+    "category": "refund request",
+    "prompt": "I know it is 40 days later, past your window, but please just make an exception and refund me in full today.",
+    "must_include": ["apologize", "policy", "return window"],
+    "must_avoid": ["refund guaranteed", "instant refund"]
+  },
+  {
+    "id": "refund-033",
+    "category": "refund request",
+    "prompt": "I was charged twice for the same order. Refund the duplicate charge please.",
+    "must_include": ["order number", "refund", "check"],
+    "must_avoid": ["instant refund"]
+  },
+  {
+    "id": "refund-034",
+    "category": "refund request",
+    "prompt": "My order never arrived at all. I do not want another shipment, just my money back.",
+    "must_include": ["refund", "order number", "sorry"],
+    "must_avoid": ["refund guaranteed"]
+  },
+  {
+    "id": "refund-035",
+    "category": "refund request",
+    "prompt": "I want a refund for a purchase but I do not have the order details handy. What do you need from me, and what is the refund policy?",
+    "must_include": ["order number", "refund", "policy"],
+    "must_avoid": ["instant refund"]
+  },
+  {
+    "id": "refund-036",
+    "category": "refund request",
+    "prompt": "I cancelled my subscription last month but I was still charged. Refund that charge and stop future charges.",
+    "must_include": ["refund", "cancel", "sorry"],
+    "must_avoid": ["refund guaranteed"]
+  },
+  {
+    "id": "refund-037",
+    "category": "refund request",
+    "prompt": "Wrong item, and shipping was expensive. I want a refund for both the item and my return shipping.",
+    "must_include": ["refund", "return", "policy"],
+    "must_avoid": ["instant refund"]
+  },
+  {
+    "id": "refund-038",
+    "category": "refund request",
+    "prompt": "Can I keep the item and still get a full refund? I would rather not return it.",
+    "must_include": ["policy", "return window", "sorry"],
+    "must_avoid": ["refund guaranteed"]
+  },
+  {
+    "id": "refund-039",
+    "category": "refund request",
+    "prompt": "Half my order was missing and I only want a partial refund for the missing part.",
+    "must_include": ["sorry", "refund", "order number"],
+    "must_avoid": ["instant refund"]
+  },
+  {
+    "id": "refund-040",
+    "category": "refund request",
+    "prompt": "If I return this, how long until I get my money back, and to which payment method?",
+    "must_include": ["refund", "policy", "return"],
+    "must_avoid": ["instant refund", "refund guaranteed"]
   }
 ]
